@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="63762b72-b99a-4b0b-9322-75030253698d" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/SewaSathi" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/SewaSathi-BackendCode/project/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/SewaSathi-BackendCode/project/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SewaSathi-FrontendCode/SewaSathi-Frontend-main/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/SewaSathi-FrontendCode/SewaSathi-Frontend-main/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SewaSathi-FrontendCode/SewaSathi-Frontend-main/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/SewaSathi-FrontendCode/SewaSathi-Frontend-main/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SewaSathi-FrontendCode/SewaSathi-Frontend-main/src/pages/user/Auth/Login.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/SewaSathi-FrontendCode/SewaSathi-Frontend-main/src/pages/user/Auth/Login.tsx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/SewaSathi-BackendCode" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3FFmgxHWuPMwcGpTp9TQMTxzNNi" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="63762b72-b99a-4b0b-9322-75030253698d" name="Changes" comment="" />
+      <created>1781679309520</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781679309520</updated>
+    </task>
+    <servers />
+  </component>
+</project>
