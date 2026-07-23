@@ -6,6 +6,7 @@ import com.sewasathi.project.model.Role;
 import com.sewasathi.project.model.Technician;
 import com.sewasathi.project.model.User;
 import com.sewasathi.project.model.UserStatus;
+import com.sewasathi.project.repository.AssignmentRepository;
 import com.sewasathi.project.repository.TechnicianRepository;
 import com.sewasathi.project.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
@@ -21,6 +22,7 @@ public class TechnicianService {
 
     private final TechnicianRepository technicianRepository;
     private final UserRepository userRepository;
+    private final AssignmentRepository assignmentRepository;
     private final PasswordEncoder passwordEncoder;
 
     public List<Technician> getAllTechnicians() {
@@ -119,6 +121,14 @@ public class TechnicianService {
     public void deleteTechnician(Long id) {
         if (!technicianRepository.existsById(id)) {
             throw new RuntimeException("Technician not found: " + id);
+        }
+
+        long linkedAssignments = assignmentRepository.countByTechnicianId(id);
+        if (linkedAssignments > 0) {
+            throw new RuntimeException(
+                    "Cannot delete technician because " + linkedAssignments +
+                            " assignment(s) still reference this technician. Remove or reassign those assignments first."
+            );
         }
 
         technicianRepository.deleteById(id);

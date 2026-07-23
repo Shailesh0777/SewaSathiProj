@@ -4,6 +4,7 @@ const BASE_URL = 'http://localhost:8080/api';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 export interface Booking {
+  provider: ReactNode;
   id: string;
   serviceId: number;
   serviceName: string;
@@ -57,6 +58,7 @@ function normalize(raw: Record<string, unknown>): Booking {
   const amount = Number(raw.amount ?? 0);
   const serviceName = String(raw.serviceName ?? '');
   return {
+    provider: raw.serviceImage ? <img src={String(raw.serviceImage)} alt={serviceName} className="w-8 h-8 rounded-full object-cover" /> : <span className="text-2xl">🛠️</span>,
     id:           String(raw.id ?? ''),
     serviceId:    Number(raw.serviceId ?? 0),
     serviceName,

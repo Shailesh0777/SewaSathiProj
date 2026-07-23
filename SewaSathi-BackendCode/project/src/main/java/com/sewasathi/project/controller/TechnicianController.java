@@ -214,6 +214,7 @@ import com.sewasathi.project.model.*;
 import com.sewasathi.project.repository.*;
 import com.sewasathi.project.service.TechnicianService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
@@ -449,9 +450,15 @@ public class TechnicianController {
     @PreAuthorize("hasRole('ADMIN')")
     @DeleteMapping("/{id}")
     public ResponseEntity<Map<String, Object>> delete(@PathVariable Long id) {
-        if (!techRepo.existsById(id))
-            return ResponseEntity.status(404).body(err("Technician not found: " + id));
-        techRepo.deleteById(id);
-        return ResponseEntity.ok(Map.of("success", true, "message", "Technician deleted"));
+        try {
+            technicianService.deleteTechnician(id);
+            return ResponseEntity.ok(Map.of("success", true, "message", "Technician deleted"));
+        } catch (RuntimeException e) {
+            String message = e.getMessage() != null ? e.getMessage() : "Failed to delete technician";
+            if (message.startsWith("Technician not found")) {
+                return ResponseEntity.status(HttpStatus.NOT_FOUND).body(err(message));
+            }
+            return ResponseEntity.status(HttpStatus.CONFLICT).body(err(message));
+        }
     }
 }

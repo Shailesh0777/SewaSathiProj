@@ -20,6 +20,7 @@ public interface AssignmentRepository extends JpaRepository<Assignment, Long> {
 
     List<Assignment> findByTechnicianId(Long technicianId);
     List<Assignment> findByBookingId(Long bookingId);
+    long countByTechnicianId(Long technicianId);
 
     // 👇 Added
     Optional<Assignment> findFirstByBookingId(Long bookingId);
